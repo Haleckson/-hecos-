@@ -10,8 +10,8 @@
     "init.js"
   ],
   "url": "https://github.com/Haleckson/-hecos-",
-  "manifest": "https://github.com/Haleckson/-hecos-/releases/download/0.0.1/module.json",
-  "download": "https://github.com/Haleckson/-hecos-/releases/download/0.0.1/-hecos-.zip",
+  "manifest": "https://github.com/Haleckson/-hecos-/releases/download/0.0.2/module.json",
+  "download": "https://github.com/Haleckson/-hecos-/releases/download/0.0.2/-hecos-.zip",
   "description": "<p>Modulo para sistema e mundo de Hecos./p>",
   "authors": [
     {
