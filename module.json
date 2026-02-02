@@ -1,0 +1,293 @@
+{
+  "id": "-hecos-",
+  "title": "- Hecos -",
+  "version": "0.0.2",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "scripts": [
+    "init.js"
+  ],
+  "url": "https://github.com/Haleckson/-hecos-",
+  "manifest": "https://github.com/Haleckson/-hecos-/releases/download/0.0.3/module.json",
+  "download": "https://github.com/Haleckson/-hecos-/releases/download/0.0.3/-hecos-.zip",
+  "description": "<p>Modulo para sistema e mundo de Hecos./p>",
+  "authors": [
+    {
+      "name": "Haleckson",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packFolders": [
+    {
+      "name": "- Hecos -",
+      "sorting": "m",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "packs": []
+    },
+    {
+      "name": "Atores",
+      "parent": "- Hecos -",
+      "sorting": "m",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "packs": [
+        "atores-npc",
+        "atores-perigos"
+      ]
+    },
+    {
+      "name": "Diversos",
+      "parent": "- Hecos -",
+      "sorting": "m",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "packs": [
+        "aventura",
+        "feats-acoes",
+        "jornais",
+        "macros",
+        "mapas",
+        "musicas",
+        "tabelas"
+      ]
+    },
+    {
+      "name": "Itens",
+      "parent": "- Hecos -",
+      "sorting": "m",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "packs": [
+        "itens-geral",
+        "itens-geral-efeitos",
+        "itens-pergaminhos",
+        "itens-varinhas"
+      ]
+    },
+    {
+      "name": "Magias",
+      "parent": "- Hecos -",
+      "sorting": "m",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "packs": [
+        "magia-efeitos",
+        "magias-feiticos"
+      ]
+    }
+  ],
+  "packs": [
+    {
+      "name": "aventura",
+      "label": "Aventura",
+      "path": "packs/diversos/aventura.db",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "atores-perigos",
+      "label": "Atores - Perigos",
+      "path": "packs/atores/atores-perigos.db",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "atores-npc",
+      "label": "Atores - NPC",
+      "path": "packs/atores/atores-npc.db",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "feats-acoes",
+      "label": "Feats e Ações",
+      "path": "packs/diversos/feats-acoes.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "itens-geral",
+      "label": "Itens - Geral",
+      "path": "packs/itens/itens-geral.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "itens-geral-efeitos",
+      "label": "Itens - Geral: Efeitos",
+      "path": "packs/itens/itens-geral-efeitos.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "itens-pergaminhos",
+      "label": "Itens - Pergaminhos",
+      "path": "packs/itens/itens-pergaminhos.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "itens-varinhas",
+      "label": "Itens - Varinhas",
+      "path": "packs/itens/itens-varinhas.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "jornais",
+      "label": "Jornais",
+      "path": "packs/diversos/jornais.db",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/diversos/macros.db",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "magia-efeitos",
+      "label": "Magia - Efeitos",
+      "path": "packs/magias/magia-efeitos.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "magias-feiticos",
+      "label": "Magia - Feitiços",
+      "path": "packs/magias/magias-feiticos.db",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "mapas",
+      "label": "Mapas",
+      "path": "packs/diversos/mapas.db",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "musicas",
+      "label": "Músicas",
+      "path": "packs/diversos/musicas.db",
+      "type": "Playlist",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "tabelas",
+      "label": "Tabelas",
+      "path": "packs/diversos/tabelas.db",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ],
+    "requires": [
+      {
+        "id": "lib-wrapper",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  }  
+}
